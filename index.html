@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Image Slider</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="flex justify-center items-center h-screen bg-gray-200">
+    <div>
+        <div class="relative w-[300px] h-[300px] overflow-hidden rounded-lg shadow-lg">
+            <img src="sldr.1.webp" alt="" class="slide w-full h-full absolute">
+            <img src="sldr.2.webp" alt="" class="slide  w-full h-full absolute hidden">
+            <img src="sldr.3.jpg" alt="" class="slide w-full h-full absolute hidden">
+            <img src="sldr.4.webp" alt="" class="slide w-full h-full absolute hidden">
+
+        </div>
+    </div>
+
+
+    <div class="text-center mt-[15px] p-[5px]">
+
+        <button onclick="prevSlide()" class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 text-white px-2 rounded">Prev</button>
+        <button onclick="nextSlide()" class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 text-white px-2 rounded">Next</button>
+
+    </div>
+
+
+    <script src=" script.js"></script>
+</body>
+
+</html>
