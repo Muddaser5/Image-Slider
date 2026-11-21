@@ -3,7 +3,7 @@ const slides = document.querySelectorAll(".slide");
 
 function showSlide(index){
     slides.forEach(slide=> slide.classList.add("hidden"));
-    slides[index].classList.remove("hidden");
+    
 }
 
 function nextSlide(){
